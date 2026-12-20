@@ -1,0 +1,11 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+
+data/
+
+.ipynb_checkpoints/
+
+notebooks/
