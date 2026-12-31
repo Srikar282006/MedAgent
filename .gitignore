@@ -9,3 +9,5 @@ data/
 .ipynb_checkpoints/
 
 notebooks/
+
+mosaic_schemas.sql/
